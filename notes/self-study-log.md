@@ -16,6 +16,11 @@
 - 自学课（07:43）：Python 数据处理——读 CSV 表格、跳过坏行并计数、按类别汇总个数/总和/平均。
   练习 `csv_stats.py` + 测试 `test_csv_stats.py`（4 个测试全过）+ 说明 `csv_stats.md`，
   已推到 gemi-python-practice（提交 7f19b91）。
+- 自学课（第二课）：网页立体感——CSS 3D 四件套（perspective、preserve-3d、
+  backface-visibility、rotateY），外层倾斜/内层翻面分层，translateZ 做层次，
+  高光跟随鼠标，尊重减少动态效果设置。
+  练习 `flip-card-3d.html` + 说明 `flip-card-3d.md` + 测试 `test_flip_card.py`
+  （3 个测试全过，JS 语法检查通过），已推到 gemi-web-practice（提交 49d21e6）。
 
 ## 待办
 
