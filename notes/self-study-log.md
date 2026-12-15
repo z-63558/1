@@ -62,3 +62,11 @@
   尊重减少动态效果、方向键可推。
   练习 `spring-ball.html` + 说明 `spring-ball.md` + 测试 `test_spring_ball.py`
   （抽 JS 用 node 真跑物理，4 个测试全过），已推到 gemi-web-practice（提交 54aa755）。
+
+- 自学课（第七课，2026-12-16 凌晨）：Python 数据结构——自己实现 LRU 缓存
+  （地方满了先扔最久没用过的，浏览器和 Python 自带 lru_cache 都是这思路）。
+  OrderedDict 维护最旧到最新顺序、访问挪到最新端；get 算用过、peek 只是偷看；
+  带过期时间 TTL（注入假时钟测过期，不用真等）；统计命中率；
+  先清过期再淘汰不误伤；再套一层 @memoize 装饰器给函数加缓存。
+  练习 `lru_cache.py` + 测试 `test_lru_cache.py`（10 个测试全过，演示正常）
+  + 说明 `lru_cache.md`，已推到 gemi-python-practice（提交 9c96a68）。
