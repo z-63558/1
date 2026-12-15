@@ -21,6 +21,11 @@
   高光跟随鼠标，尊重减少动态效果设置。
   练习 `flip-card-3d.html` + 说明 `flip-card-3d.md` + 测试 `test_flip_card.py`
   （3 个测试全过，JS 语法检查通过），已推到 gemi-web-practice（提交 49d21e6）。
+- 自学课（第三课）：自动化小工具——文件整理工具，先计划后动手
+  （plan_moves 只预览、apply_plan 才真搬），默认预览不改任何文件，
+  按类型或月份分子文件夹，重名自动改名绝不覆盖，隐藏文件和已有子文件夹跳过。
+  练习 `file_organizer.py` + 测试 `test_file_organizer.py`（7 个测试全过，
+  预览演示正常）+ 说明 `file_organizer.md`，已推到 gemi-tools（提交 8ea81d0）。
 
 ## 待办
 
