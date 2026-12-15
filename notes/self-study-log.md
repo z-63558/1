@@ -26,6 +26,12 @@
   按类型或月份分子文件夹，重名自动改名绝不覆盖，隐藏文件和已有子文件夹跳过。
   练习 `file_organizer.py` + 测试 `test_file_organizer.py`（7 个测试全过，
   预览演示正常）+ 说明 `file_organizer.md`，已推到 gemi-tools（提交 8ea81d0）。
+- 自学课（第四课）：读高收藏开源项目学结构与测试——看了 pytest-dev/pytest
+  （约 1.5 万收藏）的理念：测试就是 test_ 开头的普通函数加普通 assert，
+  运行器自动收集、逐个跑不中断、汇总加退出码（0 成功 / 1 有失败）。
+  只学思路没复制代码，自己实现了一个迷你测试运行器。
+  练习 `mini_test_runner.py` + 测试 `test_mini_test_runner.py`（7 个测试全过，
+  演示正常）+ 说明 `mini_test_runner.md`，已推到 gemi-python-practice（提交 58b319f）。
 
 ## 待办
 
