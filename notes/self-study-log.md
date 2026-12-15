@@ -33,6 +33,15 @@
   练习 `mini_test_runner.py` + 测试 `test_mini_test_runner.py`（7 个测试全过，
   演示正常）+ 说明 `mini_test_runner.md`，已推到 gemi-python-practice（提交 58b319f）。
 
+- 自学课（第五课）：Git/GitHub 协作——学开源社区常用的提交说明格式
+  Conventional Commits（类型(范围): 说明，如 feat/fix/docs），
+  以及小步提交、分支、合并请求、Issue 的基本协作方式。
+  做了一个提交说明检查工具：格式不对、类型乱写、太长、结尾加句号、
+  正文没空行都会指出问题，退出码 0/1 方便以后接自动检查。
+  练习 `commit_message_lint.py` + 测试 `test_commit_message_lint.py`
+  （11 个测试全过，演示正常）+ 说明 `commit_message_lint.md`，
+  已推到 gemi-tools（提交 e7f2994）。
+
 ## 待办
 
 - 学网页动画与立体感（CSS 3D、SVG 动画、Canvas，之后 Three.js），
