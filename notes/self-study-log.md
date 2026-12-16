@@ -78,3 +78,37 @@
   默认只预览、--write 才写进 toc 标记之间，没有标记就报错不乱写。
   练习 `md_toc.py` + 测试 `test_md_toc.py`（12 个测试全过，演示正常）
   + 说明 `md_toc.md`，已推到 gemi-tools（提交 54a4108）。
+
+## 24 小时自学总结（2026-12-15 06:29 – 2026-12-16 06:29）
+
+一共 8 课，全部带测试、全部已推上 GitHub：
+
+1. Python 数据处理：CSV 汇总（gemi-python-practice）
+2. 网页立体感：CSS 3D 翻卡（gemi-web-practice）
+3. 自动化工具：文件整理，先预览后动手（gemi-tools）
+4. 读高收藏开源项目：学 pytest 思路做迷你测试运行器（gemi-python-practice）
+5. Git/GitHub 协作：提交说明检查工具（gemi-tools）
+6. 网页动画：弹簧物理小球（gemi-web-practice，后来又优化了光影和果冻手感，
+   并开通 GitHub Pages，链接关 VPN 也能打开、能转发微信）
+7. Python 数据结构：LRU 缓存（gemi-python-practice）
+8. 自动化工具：Markdown 目录生成器（gemi-tools）
+
+各仓库新增：gemi-python-practice 多了 csv_stats、mini_test_runner、lru_cache；
+gemi-tools 多了 file_organizer、commit_message_lint、md_toc；
+gemi-web-practice 多了 flip-card-3d、spring-ball 和分享页 index.html；
+仓库 1 就是这份自学日志。
+
+## 建模学习（2026-12-16 起，目标：逼真立体奶蛙）
+
+方向（子俊张定）：头小身体胖、极端梨形、无脖子、奶黄身体、大块奶油肚皮、
+绿眼睛、短手短脚；初始侧身约 45 度站着摸肚子、不动；点身体仰天大笑；
+拖拽用单侧弹簧拉伸。来源：Three.js 官方例子和文档、GitHub 高收藏示例、
+《The Book of Shaders》、后期 Blender Python；子俊张发的课程优先。
+
+- 建模第 1 课（2026-12-16）：坐标与向量、几何体、材质与光照。
+  从一个球逐顶点按高度缩放捏成梨形（最宽处偏下、往上收窄成小头、底部压平），
+  压扁的球做奶油肚皮贴在正面；天光+主光+勾边光造立体感和影子；
+  身体肚皮装进一个组，初始侧身 45 度，拖动才转、不拖不动。
+  练习 `naiwa-3d-01.html` + 说明 `naiwa-3d-01.md` + 测试 `test_naiwa_3d_01.py`
+  （4 个测试全过，JS 语法检查通过），推到 gemi-web-practice。
+  离目标近了一步：身体轮廓和肚皮的立体底座有了，下一课加眼睛和短手短脚。
